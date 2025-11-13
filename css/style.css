@@ -1,0 +1,8 @@
+body{
+    background-color: #f0f8ff;
+    color: #00008b;
+}
+
+h2, a, a:hover, a:active, a:visited{
+    color: #dc143c;
+}
