@@ -6,3 +6,44 @@ body{
 h2, a, a:hover, a:active, a:visited{
     color: #dc143c;
 }
+hr{
+    width: 70%;
+}
+
+.cimkep{
+    margin: 0 auto;
+}
+
+.elsotabla{
+    margin: 0 auto;
+    border: 0px solid white;
+    border-collapse: collapse;
+}
+
+.masodiktabla{
+    margin: 0 auto;
+    border: 0px solid white;
+    border-collapse: collapse;
+}
+
+.kozep{
+    text-align: center;
+}
+
+.job{
+    text-align: right;
+}
+
+.bal{
+    text-align: left;
+}
+
+.elsokep{
+    width: 230px;
+    height: 153px;
+}
+.masodikkep{
+    float: right;
+    width: 230px;
+    height: 153px;
+}
